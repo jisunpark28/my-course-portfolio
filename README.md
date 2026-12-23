@@ -43,7 +43,7 @@ Hi! I'm a CPAC student at Seneca focused on systems-minded software development:
       <td><a href="https://github.com/jisunpark28/medication-reminder"><b>Android App</b></a></td>
       <td><code>React Native (Expo)</code> <code>Expo SQLite</code> <code>expo-notifications</code></td>
       <td>Offline-first Android app for patients and caregivers: medication schedules, local reminders, and one-tap dose logging. Designed from PRD, wireframes, and ERD through to implementation.</td>
-      <td align="center">Built ✅<br>(Release pending)<br><a href="DEMO_VIDEO_URL">Demo ▶</a></td>
+      <td align="center">Built ✅<br>(Release pending)<br><a href="https://youtu.be/JCgyaX62Mto">Demo ▶</a></td>
     </tr>
     <tr>
       <td align="center"><b>Catholic Kids Crafts</b></td>
