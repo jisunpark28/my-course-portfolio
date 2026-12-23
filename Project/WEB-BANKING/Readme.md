@@ -5,9 +5,6 @@ Server-side rendered banking app built with **Node.js, Express, Handlebars, expr
 **Live Demo:** https://my-course-portfolio-z7cp.vercel.app/  
 **Demo Login:** `demo1@example.com / Demo1234` (or `demo2@example.com / Demo5678`)
 
-## Architecture
-![Architecture](./docs/images/archtecture%20map.png)
-
 ## Features
 - **Auth & session guard:** credential validation, session-protected routes backed by MongoDB (connect-mongo), and hover-revealed logout on the banking view
 - **Accounts:** auto-generated 7-digit account numbers, with one Chequing and one Savings account allowed per client
@@ -23,6 +20,9 @@ Server-side rendered banking app built with **Node.js, Express, Handlebars, expr
 
 ## Tech Stack
 Node.js · Express · Express-Handlebars · express-session · connect-mongo · dotenv · randomstring · MongoDB Atlas · Vercel
+
+## Architecture
+![Architecture](./docs/images/archtecture%20map.png)
 
 ## Run Locally
 ```bash
