@@ -1,7 +1,71 @@
-# Hangman Game (Bash Script Ver.)
+# Hangman Game (Bash Version)
 
-This version of Hangman is implemented purely using **Linux Bash Shell Script**.
-It demonstrates how to manipulate strings and files using native Linux commands without relying on external programming languages like C or Python.
+A terminal Hangman game written entirely in **Bash shell scripts**. A menu script starts separate scripts for the game, the instructions, and word-bank management. Each round picks a random subject and word from a text file, shows the subject as a clue, and draws the hangman from ASCII frames stored in another text file.
+
+Part of the [Hangman Game Project](../README.md), where the same game is also built in [C](../C-Ver), [JavaScript](../JavaScript-Ver), and [C++](../C++-Ver).
+
+## Highlights
+
+- **Menu made of small scripts**: `hangmanMenu` starts `hangman`, `instruction`, `addWord`, or `deleteWord`, and returns to the menu when each one finishes.
+- **Word bank in a text file**: each line of `wordBank.txt` holds a subject and a word, for example `Animals fox`. The game counts the lines with `wc -l`, picks a random line number with `$RANDOM`, selects that line with `head` and `tail`, and splits the subject from the word with `cut`.
+- **Word-bank management**: players can add a subject and word pair, which is appended with `>>`. They can also delete a word from a list shown in four columns. The list is rewritten with `grep -v` into a temporary file and then moved back with `mv`.
+- **ASCII frames from a file**: `picture.txt` stores the hangman frames, each 7 lines tall. The game shows the frame for the current number of wrong guesses with `head` and `tail`. On a win, it alternates two victory frames with `sleep 0.3` to animate the figure.
+- **Input validation**: the game keeps asking until the input is a single letter, checked with the regular expression `^[a-zA-Z]$`.
+- **Masked word display**: the hidden word starts as `_ _ _ _`. A correct guess replaces the matching underscores in place using Bash substring expansion (`${VAR:offset:length}`).
+- **Terminal colors**: `tput setaf` colors the titles, prompts, success messages, and failure messages.
+
+## What I learned & applied
+
+- **Linux text tools as program logic**: I combined `wc -l`, `head`, `tail`, `cut`, `tr`, and `grep` to read, count, filter, and rewrite file contents, instead of using a general-purpose programming language.
+- **String handling in Bash**: I used substring extraction, string length, concatenation, and arithmetic expansion (`$(( ))`) to track matched and missed letters.
+- **Control flow**: I used `while`, `until`, and `for (( ))` loops for the menu, the game loop, and the letter-by-letter comparison.
+- **Modular shell design**: I split one program into a menu script and feature scripts that the menu runs with `./script`.
+- **Design before code**: I drew a flowchart and wrote pseudocode for the game loop, adding words, and deleting words before writing the scripts (see below).
+
+## Screenshots
+
+| Main menu | Gameplay |
+| :---: | :---: |
+| ![Main menu](images/screenshot-menu.png) | ![Gameplay](images/screenshot-gameplay.png) |
+
+| Win | Game over |
+| :---: | :---: |
+| ![Win screen](images/screenshot-win.png) | ![Game over screen](images/screenshot-game-over.png) |
+
+**Delete Words screen**
+
+![Delete words](images/screenshot-delete-words.png)
+
+## How to run
+
+On Linux, macOS, or WSL with Bash:
+
+```bash
+cd Bash-Ver
+chmod +x hangmanMenu hangman instruction addWord deleteWord
+./hangmanMenu
+```
+
+Run the game from inside `Bash-Ver`, because the scripts read `wordBank.txt` and `picture.txt` from the current folder.
+
+## Files
+
+| File | Role |
+| :--- | :--- |
+| `hangmanMenu` | Main menu |
+| `hangman` | Game loop |
+| `instruction` | How-to-play screen |
+| `addWord` | Append a subject and word to the word bank |
+| `deleteWord` | List the words and delete one from the word bank |
+| `wordBank.txt` | Subject and word pairs |
+| `picture.txt` | ASCII hangman frames |
+| `hangman.drawio` | Flowchart source |
+
+## Tech
+
+Bash · Linux command-line tools (`grep`, `cut`, `head`, `tail`, `wc`, `tr`) · `tput` terminal colors
+
+---
 
 ## Logic Flow (Flowchart)
 
