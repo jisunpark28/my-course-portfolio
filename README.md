@@ -39,18 +39,18 @@ Hi! I'm a CPAC student at Seneca focused on systems-minded software development:
   </thead>
   <tbody>
     <tr>
+      <td align="center"><b>Medication Reminder</b><br></td>
+      <td><a href="https://github.com/jisunpark28/medication-reminder"><b>Android App</b></a></td>
+      <td><code>React Native (Expo)</code> <code>Expo SQLite</code> <code>expo-notifications</code></td>
+      <td>Offline-first Android app for patients and caregivers: medication schedules, local reminders, and one-tap dose logging. Designed from PRD, wireframes, and ERD through to implementation.</td>
+      <td align="center">Built ✅<br>(Release pending)<br><a href="DEMO_VIDEO_URL">Demo ▶</a></td>
+    </tr>
+    <tr>
       <td align="center"><b>Catholic Kids Crafts</b></td>
       <td><a href="https://github.com/jisunpark28/catholickidscrafts"><b>Web App</b></a></td>
       <td><code>Cursor</code> <code>Vercel</code> <code>Neon</code> <code>Git/GitHub</code></td>
       <td><b>Built entirely through AI prompting (Cursor).</b> Owned product direction, prompt design, iterative review, testing, and live deployment.</td>
       <td align="center"><a href="https://catholickidscrafts.com">Live ✅</a></td>
-    </tr>
-    <tr>
-      <td align="center"><b>Medication Reminder</b><br></td>
-      <td><a href="https://github.com/jisunpark28/medication-reminder"><b>Mobile App</b></a></td>
-      <td><code>TBD</code></td>
-      <td>Medication & supplement reminders with shared tracking for family and caregivers</td>
-      <td align="center">In Progress 🏗️</td>
     </tr>
   </tbody>
 </table>
