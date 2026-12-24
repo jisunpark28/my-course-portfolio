@@ -134,6 +134,12 @@ const char* HangmanGame::getDisplayWord() const {
     return m_display ? m_display : "";
 }
 
+const char* HangmanGame::getCurrentHint() const {
+    if (!m_answer) return "No hint available.";
+    const char* hint = m_wordProvider.getHintForWord(m_answer);
+    return hint ? hint : "No hint available.";
+}
+
 bool HangmanGame::isGameOver() const {
     return m_isGameOver;
 }

@@ -69,6 +69,7 @@ int main() {
             << " | Energy: " << game.getPlayer()->getBridgeEnergy()
             << " | Score: " << game.getPlayer()->getStarPieces() << std::endl;
         std::cout << "Word: " << game.getDisplayWord() << std::endl;
+        std::cout << "Hint: " << game.getCurrentHint() << std::endl;
         std::cout << "Enter a letter to guess (or 1 for Hint, 2 for Heal): ";
         std::cin >> guess;
 

@@ -48,6 +48,7 @@ public:
 
     // Getters for UI
     const char* getDisplayWord() const;
+    const char* getCurrentHint() const;
     bool isGameOver() const;
     const PlayerProfile* getPlayer() const;
 };
